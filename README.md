@@ -17,7 +17,8 @@ As a Tech Intern, I have worked across multiple areas of technology:
 * Built the complete B2B application frontend, delivering all user-facing screens and interfaces. 
 * Built a System analysing customer spending and wallet-recharge behavior to optimize SMS, WhatsApp, and push-notification frequency, reducing unnecessary communication cost.
 * Conducted end-to-end testing of a completely new platform for tracking orders and delivery partners during the transition to a new application, ensuring the system worked as expected.
-* Currently working on data engineering tasks, including updating and analyzing incoming data, writing SQL queries to fetch required data, and optimizing existing queries for improved efficiency. 
+* Built end-to-end dashboards tailored to Finance, Foundation Office, and D2C teams with tables, charts, and rankings,
+replacing Redash/PostgreSQL reports with direct access to optimized, validated BigQuery data for self-service analytics.
 * Developed the complete backend for the notification service in Python and integrated the required APIs into the existing Sid’s Farm D2C application to enable personalized customer notifications.
 
 Working across these areas has given me the opportunity to explore different sides of technology instead of being limited to one particular domain.
